@@ -9,8 +9,6 @@ class AutomationEngine:
     def __init__(self, storage_path='automations.json'):
         self.storage_path = storage_path
         self.automations = self._load_automations()
-        # Set your OpenAI API key here or via environment variable
-        openai.api_key = os.getenv('OPENAI_API_KEY', '')
     
     def _load_automations(self) -> Dict:
         """Load automations from storage"""
@@ -30,7 +28,7 @@ class AutomationEngine:
         
         # Use AI to parse the description and create automation steps
         try:
-            response = openai.ChatCompletion.create(
+            response = openai.OpenAI().chat.completions.create(  # reads OPENAI_API_KEY
                 model="gpt-3.5-turbo",
                 messages=[
                     {"role": "system", "content": "You are an automation assistant. Convert user descriptions into structured automation steps. Return JSON with: name, description, trigger, actions (array of steps), parameters."},

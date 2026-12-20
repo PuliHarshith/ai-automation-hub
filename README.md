@@ -2,6 +2,8 @@
 
 AI-powered automation platform with endless possibilities - Create, manage, and deploy custom automations using natural language and AI agents.
 
+**Live demo:** https://puliharshith.github.io/ai-automation-hub/ (runs in your browser; it saves entries but does not execute them)
+
 ## ✨ Features
 
 - **Natural Language Automation Creation**: Describe what you want to automate in plain English
@@ -22,7 +24,7 @@ AI-powered automation platform with endless possibilities - Create, manage, and 
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/lucky01122004/ai-automation-hub.git
+git clone https://github.com/PuliHarshith/ai-automation-hub.git
 cd ai-automation-hub
 ```
 
